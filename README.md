@@ -1,4 +1,4 @@
-# 🏥 MediCare Clinics Risk Assessment Report
+# MediCare Clinics Risk Assessment Report
 
 ![Cybersecurity](https://img.shields.io/badge/Field-Cybersecurity-blue)
 ![Topic](https://img.shields.io/badge/Topic-Risk%20Assessment-green)
